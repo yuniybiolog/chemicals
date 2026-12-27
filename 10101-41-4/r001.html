@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CaSO₄·2H₂O (гипс) — CAS 10101-41-4</title>
+
+  <!-- Метаданные для поиска и реестра -->
+  <meta name="cas" content="10101-41-4">
+  <meta name="formula" content="CaSO4·2H2O">
+  <meta name="qualification" content="ч.д.а.">
+  <meta name="manufacturer" content="Реахим">
+  <meta name="lot" content="2024-01">
+  <meta name="description" content="Сульфат кальция дигидрат (гипс), CAS 10101-41-4. Свойства, меры предосторожности, хранение.">
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f6f8fa;
+      --text: #1f2328;
+      --text-muted: #59636e;
+      --accent: #0969da;
+      --accent-hover: #0550ae;
+      --border: #d1d9e0;
+      --card-bg: #ffffff;
+      --shadow: 0 1px 3px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.04);
+      --radius: 12px;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+      --danger-bg: #ffebe9;
+      --danger-border: #cf222e;
+      --ok-bg: #dafbe1;
+      --ok-border: #1a7f37;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --bg-alt: #161b22;
+        --text: #e6edf3;
+        --text-muted: #8b949e;
+        --accent: #58a6ff;
+        --accent-hover: #79c0ff;
+        --border: #30363d;
+        --card-bg: #161b22;
+        --shadow: 0 1px 3px rgba(0,0,0,.4), 0 4px 12px rgba(0,0,0,.3);
+        --warn-bg: #3d2e00;
+        --warn-border: #d4a72c;
+        --danger-bg: #3d1214;
+        --danger-border: #cf222e;
+        --ok-bg: #12261e;
+        --ok-border: #1a7f37;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg-alt);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    /* ===== Header ===== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 16px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .nav {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+    }
+
+    .nav a {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+
+    .nav a:hover { color: var(--text); }
+
+    /* ===== Заголовок реактива ===== */
+    .reagent-head {
+      padding: 40px 0 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reagent-head__title {
+      margin: 0 0 6px;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .reagent-head__subtitle {
+      margin: 0 0 18px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      color: var(--text);
+    }
+
+    .badge--cas {
+      background: color-mix(in srgb, var(--accent) 15%, var(--bg));
+      border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .badge--id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--text-muted);
+    }
+
+    /* ===== Секции ===== */
+    .section {
+      padding: 32px 0;
+    }
+
+    .section__title {
+      margin: 0 0 16px;
+      font-size: 1.3rem;
+      letter-spacing: -0.01em;
+    }
+
+    /* ===== Таблица свойств ===== */
+    .props {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .props tr + tr td { border-top: 1px solid var(--border); }
+
+    .props th, .props td {
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 0.95rem;
+      vertical-align: top;
+    }
+
+    .props th {
+      width: 40%;
+      color: var(--text-muted);
+      font-weight: 500;
+      background: var(--bg-alt);
+    }
+
+    /* ===== Карточки-предупреждения ===== */
+    .callout {
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      margin: 0 0 12px;
+    }
+
+    .callout--ok {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+    }
+
+    .callout--warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .callout--danger {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+
+    .callout__title {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .callout p:last-child { margin-bottom: 0; }
+    .callout ul { margin: 6px 0 0; padding-left: 20px; }
+
+    /* ===== Список ===== */
+    .list {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .list li { margin-bottom: 6px; }
+
+    /* ===== Футер ===== */
+    .footer {
+      padding: 32px 0;
+      margin-top: 24px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    /* ===== Адаптив ===== */
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+      .nav { gap: 14px; }
+      .props th { width: 45%; }
+      .props th, .props td { padding: 10px 12px; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="logo">🧪 Реактивы</a>
+      <nav class="nav">
+        <a href="../index.html">Все реактивы</a>
+        <a href="#properties">Свойства</a>
+        <a href="#safety">Безопасность</a>
+        <a href="#storage">Хранение</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== Заголовок реактива ===== -->
+    <section class="reagent-head">
+      <h1 class="reagent-head__title">Сульфат кальция дигидрат</h1>
+      <p class="reagent-head__subtitle">Гипс · алебастр · CaSO₄·2H₂O</p>
+
+      <div class="badges">
+        <span class="badge badge--cas">CAS 10101-41-4</span>
+        <span class="badge">ч.д.а.</span>
+        <span class="badge">Реахим</span>
+        <span class="badge">партия 2024-01</span>
+        <span class="badge badge--id">ID: r001</span>
+      </div>
+    </section>
+
+    <!-- ===== Свойства ===== -->
+    <section id="properties" class="section">
+      <h2 class="section__title">Свойства</h2>
+      <table class="props">
+        <tbody>
+          <tr>
+            <th>Химическая формула</th>
+            <td>CaSO₄·2H₂O</td>
+          </tr>
+          <tr>
+            <th>CAS</th>
+            <td><code>10101-41-4</code></td>
+          </tr>
+          <tr>
+            <th>Молярная масса</th>
+            <td>172,17 г/моль</td>
+          </tr>
+          <tr>
+            <th>Внешний вид</th>
+            <td>Белый порошок или бесцветные кристаллы, без запаха</td>
+          </tr>
+          <tr>
+            <th>Плотность</th>
+            <td>2,32 г/см³</td>
+          </tr>
+          <tr>
+            <th>Температура разложения</th>
+            <td>~128 °C (теряет воду), обезвоживается до CaSO₄ при ~163 °C</td>
+          </tr>
+          <tr>
+            <th>Растворимость в воде</th>
+            <td>0,24 г/100 мл (20 °C); 0,21 г/100 мл (100 °C) — малорастворим</td>
+          </tr>
+          <tr>
+            <th>Растворимость в других растворителях</th>
+            <td>Не растворим в этаноле, эфире; медленно растворяется в разбавленных кислотах</td>
+          </tr>
+          <tr>
+            <th>pH (насыщенный раствор)</th>
+            <td>~7 (нейтральный)</td>
+          </tr>
+          <tr>
+            <th>Синонимы</th>
+            <td>Гипс, алебастр, кальция сульфат дигидрат, gypsum</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== Безопасность ===== -->
+    <section id="safety" class="section">
+      <h2 class="section__title">Безопасность</h2>
+
+      <div class="callout callout--ok">
+        <p class="callout__title">✅ Общий уровень опасности: низкий</p>
+        <p>Не токсичен, не горюч, не взрывоопасен. Относится к малоопасным веществам (4 класс опасности).</p>
+      </div>
+
+      <div class="callout callout--warn">
+        <p class="callout__title">⚠️ Меры предосторожности</p>
+        <ul>
+          <li>Избегать вдыхания пыли — может раздражать дыхательные пути</li>
+          <li>При работе с порошком использовать респиратор и защитные очки</li>
+          <li>Попадание в глаза — промыть большим количеством воды</li>
+          <li>При попадании на кожу — смыть водой с мылом</li>
+          <li>Не принимать внутрь (технический продукт)</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p class="callout__title">🧯 Пожаротушение</p>
+        <p>Не горюч. При пожаре в помещении использовать любые средства пожаротушения, подходящие для окружающих материалов.</p>
+      </div>
+    </section>
+
+    <!-- ===== Хранение ===== -->
+    <section id="storage" class="section">
+      <h2 class="section__title">Хранение</h2>
+
+      <ul class="list">
+        <li>Хранить в сухом, прохладном, хорошо вентилируемом помещении</li>
+        <li>Температура: от −20 °C до +40 °C</li>
+        <li>Беречь от влаги — гигроскопичен, при увлажнении слёживается</li>
+        <li>Хранить в плотно закрытой таре (полиэтилен, стекло, металл)</li>
+        <li>Держать отдельно от сильных кислот и пищевых продуктов</li>
+        <li>Срок хранения: не ограничен при соблюдении условий</li>
+      </ul>
+    </section>
+
+    <!-- ===== Дополнительно ===== -->
+    <section class="section">
+      <h2 class="section__title">Дополнительная информация</h2>
+      <p>Природный гипс — минерал осадочного происхождения. Применяется в строительстве (штукатурка, гипсокартон), медицине (фиксация переломов), сельском хозяйстве (мелиорант), в химической промышленности как источник кальция.</p>
+      <p>При нагревании до 120–180 °C переходит в полугидрат (алебастр, CaSO₄·0,5H₂O), который при затворении водой снова образует дигидрат — на этом основано схватывание гипсовых вяжущих.</p>
+    </section>
+
+    <p>
+      <a href="../index.html" class="back-link">← Вернуться ко всем реактивам</a>
+    </p>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Реактив r001 · CAS 10101-41-4 · Данные носят справочный характер</p>
+    </div>
+  </footer>
+
+</body>
+</html>
