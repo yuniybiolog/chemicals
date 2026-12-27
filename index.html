@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт на GitHub Pages</title>
+  <meta name="description" content="Демо-сайт, размещённый на GitHub Pages">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">🚀 MySite</a>
+      <nav class="nav">
+        <a href="#features">Возможности</a>
+        <a href="#about">О проекте</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero__title">Привет, мир! 👋</h1>
+        <p class="hero__subtitle">
+          Этот сайт размещён бесплатно на <strong>GitHub Pages</strong>.
+          Меняй текст, добавляй свои блоки — и сайт обновится автоматически после <code>git push</code>.
+        </p>
+        <div class="hero__actions">
+          <a href="#features" class="btn btn--primary">Смотреть возможности</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn--ghost">Мой GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section__title">Возможности</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Быстро</h3>
+            <p>Статический сайт грузится мгновенно — никаких баз данных и серверного рендеринга.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🆓</div>
+            <h3>Бесплатно</h3>
+            <p>GitHub Pages бесплатен для публичных репозиториев: 1 ГБ сайт и 100 ГБ трафика в месяц.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🔒</div>
+            <h3>HTTPS из коробки</h3>
+            <p>Автоматический SSL-сертификат для домена <code>*.github.io</code> и кастомных доменов.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🔄</div>
+            <h3>Автодеплой</h3>
+            <p>Каждый <code>git push</code> в ветку <code>main</code> автоматически обновляет сайт.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">О проекте</h2>
+        <p class="section__text">
+          Это демо-страница, которую можно использовать как шаблон для своего портфолио,
+          лендинга или блога. Достаточно заменить тексты и картинки на свои.
+        </p>
+        <ul class="checklist">
+          <li>Чистый HTML + CSS без зависимостей</li>
+          <li>Адаптивная вёрстка (мобильные, планшеты, десктоп)</li>
+          <li>Тёмная и светлая тема автоматически (по настройкам ОС)</li>
+          <li>Плавные анимации при прокрутке</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <p class="section__text">
+          Свяжитесь со мной удобным способом:
+        </p>
+        <div class="contacts">
+          <a href="mailto:you@example.com" class="contact">📧 you@example.com</a>
+          <a href="https://t.me/username" target="_blank" rel="noopener" class="contact">✈️ Telegram</a>
+          <a href="https://github.com/username" target="_blank" rel="noopener" class="contact">🐙 GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> MySite. Сделано с ❤️ на GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
